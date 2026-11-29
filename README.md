@@ -1,134 +1,197 @@
-<div align="center">
+# 🎨 Quest HTML & CSS Advanced — Huddle Landing Page
+*[Leia em Português](#-quest-html-e-css-avançados--huddle-landing-page)*
 
-# 🎨 Quest HTML e CSS Avançados
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
+![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-blue)
+![Stack](https://img.shields.io/badge/Stack-HTML5%20%26%20CSS3-orange)
+![Responsive](https://img.shields.io/badge/Design-Desktop%20%26%20Mobile-purple)
 
-**Desafio final dos módulos avançados de HTML e CSS do curso de extensão do Dev em Dobro.**
+Responsive landing page reproducing the **Huddle Landing Page** challenge from **Frontend Mentor**, built as the final project for the advanced HTML and CSS modules of **[Dev em Dobro](https://www.devemdobro.com/)**'s extension course. Focused on high visual fidelity across both desktop and mobile viewports using semantic HTML5, modular CSS3, and scalable SVG assets.
 
-Reprodução da **Huddle Landing Page**, desafio do Frontend Mentor, com HTML e CSS, em versão desktop e mobile.
-
-<br />
-
-[![Ver online](https://img.shields.io/badge/🌐_Ver_projeto_online-3F54A3?style=for-the-badge&labelColor=1a1a1a)](https://camilabernardis.github.io/quest-html-e-css-avancados/)
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Responsivo](https://img.shields.io/badge/Layout-Responsivo-6c5ce7?style=flat-square)
-![Frontend Mentor](https://img.shields.io/badge/Frontend_Mentor-3F54A3?style=flat-square&logo=frontendmentor&logoColor=white)
-
-</div>
+[![Access live application](https://img.shields.io/badge/🌐_Access_live_project-8257e5?style=for-the-badge&labelColor=1a1a1a)](https://camilabernardis.github.io/quest-html-e-css-avancados/)
 
 ---
 
-## 📖 Sobre o projeto
+## 📸 Application Preview
 
-Este projeto foi a **"prova final"** dos módulos avançados de **HTML e CSS** do curso de extensão do **[Dev em Dobro](https://www.devemdobro.com/)**. O desafio escolhido foi o **[Huddle landing page with a single introductory section](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0)**, do **Frontend Mentor**: a partir de um design pronto, reproduzir a página o mais fielmente possível, tanto na versão **desktop** quanto na **mobile**.
+<p align="center">
+  <img src="src/design/desktop-design.jpg" alt="Proposed Desktop Design" width="45%">
+  <img src="src/images/Captura%20de%20tela%201.png" alt="Implemented Desktop View" width="45%">
+</p>
 
-É um exercício de **fidelidade ao design**: espaçamentos, tamanhos, cores, tipografia e comportamento da página em telas diferentes precisam ficar como o layout original.
+<p align="center">
+  <img src="src/design/mobile-design.jpg" alt="Proposed Mobile Design" width="30%">
+  <img src="src/images/Captura%20de%20tela%202.png" alt="Implemented Mobile View" width="30%">
+</p>
 
-## 🎯 Comparativo: proposto x finalizado
-
-O design proposto vem do próprio desafio e serviu de referência. O resultado ao lado é o que eu construí.
-
-### 🖥️ Desktop
-
-| Design proposto | Meu resultado |
-|:---:|:---:|
-| <img src="src/design/desktop-design.jpg" alt="Design proposto - desktop" width="420" /> | <img src="src/images/Captura%20de%20tela%201.png" alt="Projeto finalizado - desktop" width="420" /> |
-
-### 📱 Mobile
-
-| Design proposto | Meu resultado |
-|:---:|:---:|
-| <img src="src/design/mobile-design.jpg" alt="Design proposto - mobile" width="220" /> | <img src="src/images/Captura%20de%20tela%202.png" alt="Projeto finalizado - mobile" width="220" /> |
-
-## ✨ Destaques
-
-- Reprodução fiel de um design em **duas versões**: desktop e mobile
-- Layout **responsivo**, que se adapta ao tamanho da tela
-- Uso de um **guia de estilos** (`style-guide.md`) com as definições do design
-- **Estados ativos** (hover) nos botões e ícones, com transição suave, seguindo o resultado esperado do desafio
-- Fundos e ilustração em **SVG**, que não perdem qualidade em nenhum tamanho de tela
-- CSS organizado em **três arquivos** (reset, estilos e responsivo)
-
-## 🛠️ Tecnologias
-
-- **HTML5**: estrutura semântica da página
-- **CSS3**: estilização, layout, responsividade e efeitos de hover com `transition`
-
-## 📂 Estrutura do projeto
-
-```
-quest-html-e-css-avancados/
-├── index.html                  # Página principal
-├── style-guide.md              # Guia de estilos do design (cores, fontes etc.)
-├── README.md
-└── src/
-    ├── css/
-    │   ├── reset.css           # Zera os estilos padrão do navegador
-    │   ├── estilos.css         # Estilos principais (versão desktop)
-    │   └── responsivo.css      # Ajustes para telas menores
-    ├── design/                 # Material de apoio do desafio (referência para comparação)
-    │   ├── desktop-design.jpg
-    │   ├── mobile-design.jpg
-    │   ├── desktop-preview.jpg
-    │   ├── active-states.jpg   # Resultado esperado dos estados ativos
-    │   └── identificando-elementos-visualmente.png
-    └── images/                 # Imagens usadas na página e prints do resultado
-        ├── bg-desktop.svg
-        ├── bg-mobile.svg
-        ├── illustration-mockups.svg
-        ├── logo.svg
-        ├── favicon-32x32.png
-        └── Captura de tela 1.png, Captura de tela 2.png
-```
-
-## 🚀 Como rodar localmente
-
-```bash
-# 1. Clone o repositório
-git clone https://github.com/camilabernardis/quest-html-e-css-avancados.git
-
-# 2. Entre na pasta
-cd quest-html-e-css-avancados
-
-# 3. Abra o index.html no navegador
-```
-
-Não precisa instalar nada, é só abrir o `index.html`. 😉
-
-## 💪 Facilidades e desafios
-
-**O que foi tranquilo:** graças aos resumos que fiz durante as aulas anteriores, consegui montar o HTML e o CSS de estilos sem grandes dificuldades. Ter anotações próprias fez toda a diferença.
-
-**O que foi mais difícil:** a parte **responsiva**. Reorganizar tamanhos e margens para a versão mobile deu mais trabalho do que o esperado. Resolvi consultando meus resumos e pesquisando na internet, e consegui finalizar o desafio da melhor forma possível.
-
-## 💡 Aprendizados
-
-- Transformar um design pronto em código, prestando atenção em cada detalhe
-- Organizar **tamanhos, margens e espaçamentos** para diferentes telas
-- Criar **estados de hover** com transição suave
-- Usar **anotações e resumos** como ferramenta de consulta
-- Pesquisar com autonomia quando surge uma dificuldade
-- Trabalhar com um **guia de estilos**
-- Identificar visualmente os elementos do design antes de codar
-- Separar o CSS por responsabilidade (reset, estilos e responsivo)
-
-## 🙏 Agradecimentos
-
-À equipe do **[Dev em Dobro](https://www.devemdobro.com/)** pelo curso e pelo desafio, e ao **[Frontend Mentor](https://www.frontendmentor.io/)** pela proposta de design.
-
-## 👩‍💻 Autora
-
-**Camila Bernardi**
-
-[![GitHub](https://img.shields.io/badge/GitHub-camilabernardis-181717?style=flat-square&logo=github)](https://github.com/camilabernardis)
+> *System screens: Side-by-side comparison between the Frontend Mentor reference layouts (desktop and mobile) and the implemented web page.*
 
 ---
 
-<div align="center">
+## 📊 Project Impact & Metrics
 
-Feito com 💙 e muitos ajustes de margem. 😅
+- **Dual-Viewport Fidelity:** Reproduces both desktop and mobile reference designs with attention to spacing, typography, color tokens (`style-guide.md`), and layout structure.
+- **Zero Friction (No-Install):** Pure static HTML5 and CSS3 implementation that opens directly in any modern browser without build tools or external frameworks.
+- **Modular CSS Architecture:** Organized across three dedicated stylesheets (`reset.css`, `estilos.css`, and `responsivo.css`) separating browser normalization, base/desktop styling, and mobile responsive adaptations.
+- **Zero Infrastructure Cost:** 100% *client-side* project hosted on GitHub Pages with native **HTTPS** support and crisp vector SVG illustrations.
 
-⭐ Se gostou do projeto, deixa uma estrelinha!
+---
 
-</div>
+## 🧩 Context & Problem Solved
+
+Translating a static design specification into a responsive web page requires careful alignment of typography, colors, margins, and layout proportions across screen sizes while preserving crisp visuals and smooth interactive states.
+
+**The Solution:** Built as the capstone exercise for the advanced HTML and CSS modules at **[Dev em Dobro](https://www.devemdobro.com/)** using the **[Huddle landing page with a single introductory section](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0)** challenge from **Frontend Mentor**, following `style-guide.md` and organizing CSS into `reset.css`, `estilos.css`, and `responsivo.css`.
+
+---
+
+## ✨ Key Features
+
+- 🖥️ **Desktop & Mobile Layouts:** Responsive layout adapting structure, proportions, and spacing between desktop and mobile viewports.
+- 🎨 **Design Guide Alignment (`style-guide.md`):** Consistent color palette, typography, and spacing derived from the challenge style guide.
+- ✨ **Smooth Hover Transitions:** Interactive hover states on buttons and icons implemented with CSS `transition`.
+- 🖼️ **Scalable Vector Assets (SVG):** Uses vector illustrations and backgrounds (`bg-desktop.svg`, `bg-mobile.svg`, `illustration-mockups.svg`, `logo.svg`) that remain sharp across resolutions.
+- 🧩 **Separated CSS Responsibilities:** Clean division of concerns across `reset.css`, `estilos.css`, and `responsivo.css`.
+
+---
+
+## 🛠️ Tech Stack & Workflow
+
+- **Markup & Styling:** HTML5, CSS3 (`transition`, responsive media queries, modular stylesheets)
+- **Visual Assets & Reference:** SVG illustrations/backgrounds, `style-guide.md`, Frontend Mentor design references
+- **Hosting & Version Control:** Git, GitHub, and GitHub Pages (HTTPS)
+
+---
+
+## 🧠 Technical Challenges Overcome (Troubleshooting)
+
+1. **Responsive Layout & Spacing Adjustments:** Reorganizing element sizes, margins, and spacing for the mobile viewport proved more demanding than the initial desktop structure. This was resolved by reviewing personal study notes and conducting targeted web research to refine responsive rules in `responsivo.css`.
+2. **Maintaining Visual Fidelity to Reference Designs:** Matching layout proportions, typography, and interactive hover states against the reference guides (`desktop-design.jpg`, `mobile-design.jpg`, `active-states.jpg`, and `style-guide.md`) required iterative visual comparison and CSS tuning.
+3. **Structuring Maintainable Stylesheets:** Splitting reset rules (`reset.css`), core styling (`estilos.css`), and responsive overrides (`responsivo.css`) kept each file focused and easier to maintain.
+
+---
+
+## 🚀 How to Run Locally
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/camilabernardis/quest-html-e-css-avancados.git
+   ```
+
+2. Navigate to the project directory:
+   ```bash
+   cd quest-html-e-css-avancados
+   ```
+
+3. Open `index.html` directly in your browser, or start a local HTTP server:
+   ```bash
+   python3 -m http.server 8000
+   ```
+
+4. Open `http://localhost:8000` in your browser (if using the local server).
+
+---
+
+## 👩‍💻 Author
+
+Developed by **Camila Bernardis** — Systems Analysis and Development Student (FATEC SJC)
+
+---
+
+# 🎨 Quest HTML e CSS Avançados — Huddle Landing Page
+*[Read in English](#-quest-html--css-advanced--huddle-landing-page)*
+
+![Status](https://img.shields.io/badge/Status-Conclu%C3%ADdo-brightgreen)
+![Deploy](https://img.shields.io/badge/Deploy-GitHub%20Pages-blue)
+![Stack](https://img.shields.io/badge/Stack-HTML5%20%26%20CSS3-orange)
+![Responsive](https://img.shields.io/badge/Layout-Desktop%20%26%20Mobile-purple)
+
+Landing page responsiva que reproduz o desafio **Huddle Landing Page** do **Frontend Mentor**, desenvolvida como desafio final dos módulos avançados de HTML e CSS do curso de extensão do **[Dev em Dobro](https://www.devemdobro.com/)**. O projeto foca na fidelidade visual nas versões desktop e mobile utilizando HTML5 semântico, CSS3 modularizado e ilustrações em SVG.
+
+[![Acesse a aplicação ao vivo](https://img.shields.io/badge/🌐_Acessar_projeto_online-8257e5?style=for-the-badge&labelColor=1a1a1a)](https://camilabernardis.github.io/quest-html-e-css-avancados/)
+
+---
+
+## 📸 Preview da Aplicação
+
+<p align="center">
+  <img src="src/design/desktop-design.jpg" alt="Design Proposto - Desktop" width="45%">
+  <img src="src/images/Captura%20de%20tela%201.png" alt="Resultado Final - Desktop" width="45%">
+</p>
+
+<p align="center">
+  <img src="src/design/mobile-design.jpg" alt="Design Proposto - Mobile" width="30%">
+  <img src="src/images/Captura%20de%20tela%202.png" alt="Resultado Final - Mobile" width="30%">
+</p>
+
+> *Telas do sistema: Comparativo lado a lado entre os layouts de referência do Frontend Mentor (desktop e mobile) e a implementação finalizada.*
+
+---
+
+## 📊 Impacto e Métricas do Projeto
+
+- **Fidelidade em Duas Telas:** Reproduz as versões desktop e mobile com atenção a espaçamentos, tipografia, definições do `style-guide.md` e estrutura visual.
+- **Zero Fricção (No-Install):** Implementação estática em HTML5 e CSS3 que abre diretamente no navegador sem necessidade de build ou frameworks externos.
+- **Arquitetura CSS em 3 Arquivos:** Organização dividida entre `reset.css`, `estilos.css` e `responsivo.css` para separar reset do navegador, estilos principais e adaptações responsivas.
+- **Custo Zero de Infraestrutura:** Projeto 100% *client-side* hospedado no GitHub Pages com suporte nativo a **HTTPS** e assets vetoriais em SVG.
+
+---
+
+## 🧩 Contexto e Problema Resolvido
+
+Transformar um layout de referência em código funcional exige manter fidelidade em cores, tipografia, margens e espaçamentos entre diferentes tamanhos de tela, além de garantir transições suaves nos estados interativos.
+
+**A Solução:** Desenvolvido como prova final dos módulos avançados de HTML e CSS do curso de extensão do **[Dev em Dobro](https://www.devemdobro.com/)** a partir do desafio **[Huddle landing page with a single introductory section](https://www.frontendmentor.io/challenges/huddle-landing-page-with-a-single-introductory-section-B_2Wvxgi0)** do **Frontend Mentor**, utilizando o `style-guide.md` e organizando o CSS em `reset.css`, `estilos.css` e `responsivo.css`.
+
+---
+
+## ✨ Funcionalidades Principais
+
+- 🖥️ **Versões Desktop e Mobile:** Layout responsivo que adapta tamanhos, margens e organização visual conforme a largura da tela.
+- 🎨 **Base no Guia de Estilos (`style-guide.md`):** Aplicação de cores, fontes e espaçamentos definidos nas especificações do desafio.
+- ✨ **Estados de Hover com Transição:** Efeitos de hover em botões e ícones construídos com `transition` no CSS.
+- 🖼️ **Fundos e Ilustrações em SVG:** Uso de vetores (`bg-desktop.svg`, `bg-mobile.svg`, `illustration-mockups.svg`, `logo.svg`) sem perda de qualidade em qualquer resolução.
+- 🧩 **CSS Organizado por Responsabilidade:** Separação clara entre reset, estilos base e ajustes responsivos.
+
+---
+
+## 🛠️ Stack Tecnológica e Workflow
+
+- **Marcação e Estilização:** HTML5, CSS3 (`transition`, media queries responsivas, organização modular em arquivos CSS)
+- **Assets e Referência de Design:** Ilustrações e fundos em SVG, `style-guide.md`, arquivos de referência do Frontend Mentor
+- **Hospedagem e Versionamento:** Git, GitHub e GitHub Pages (HTTPS)
+
+---
+
+## 🧠 Desafios Técnicos Superados (Troubleshooting)
+
+1. **Ajustes de Layout na Versão Responsiva:** Reorganizar tamanhos e margens para a versão mobile exigiu mais trabalho do que a estrutura inicial, sendo resolvido com consulta aos resumos das aulas anteriores e pesquisas complementares para refinar as regras em `responsivo.css`.
+2. **Fidelidade Visual ao Layout Proposto:** Aproximar espaçamentos, alinhamentos e estados de hover das referências (`desktop-design.jpg`, `mobile-design.jpg`, `active-states.jpg` e `style-guide.md`) exigiu inspeção visual constante e ajustes finos no CSS.
+3. **Separação de Responsabilidades no CSS:** Dividir o código em `reset.css`, `estilos.css` e `responsivo.css` evitou misturar regras globais com ajustes de tela e facilitou a manutenção.
+
+---
+
+## 🚀 Como Executar Localmente
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/camilabernardis/quest-html-e-css-avancados.git
+   ```
+
+2. Acesse o diretório:
+   ```bash
+   cd quest-html-e-css-avancados
+   ```
+
+3. Abra o arquivo `index.html` diretamente no navegador, ou inicie um servidor HTTP local:
+   ```bash
+   python3 -m http.server 8000
+   ```
+
+4. Abra `http://localhost:8000` no navegador (caso opte pelo servidor local).
+
+---
+
+## 👩‍💻 Autoria
+
+Desenvolvido por **Camila Bernardis** — Analista e Desenvolvedora de Sistemas (FATEC SJC)
